@@ -1,5 +1,5 @@
-###### Ideas
-Basic features
+# Ideas
+**Basic features**
 1. Check preferences of people => music, dance etc.
 2. Message with other people you have been matched with
 3. Check viitors / likes => Likes can be blurred pictures so you cant actually see who liked you
@@ -9,14 +9,14 @@ Basic features
 7. Super like => indicates who used a superlike
 8. Undo => undo a mistake you made for example you pressed: Didn't like but you ment like
 
-From strangers towards partnerships
+**From strangers towards partnerships**
 1. Communication with them
 2. Same interests as the other person
 3. having a laugh
 4. Meet each other
 5. Share stories with each other
 
-Jobstory
+**Jobstory**
 1. As a user I want to meet people who live within a radius of 30 km from me
 2. As a user, I want to talk to people I've been matched with
 3. As a user I want to be able to link my social media account
