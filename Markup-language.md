@@ -47,3 +47,6 @@ Flour, Cheese, Tomatoes, Milk, fries
 ```
 ![markdown finish][markdown]
 [markdown] : https://rowinruizendaal.github.io/project-tech/img/markdown.png
+
+
+![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
