@@ -30,4 +30,20 @@ I read this interesting quote the other day:
 
 Flour, Cheese, Tomatoes, Milk, fries
 
+1. Cut the cheese, 
+2. Slice the tomatoes, 
+3. Rub the tomatoes in flour
+
+* Calculus, 
+    * A professor, 
+    * Has no hair, 
+    * Often wears green
+
+* Castafiore,
+    * An opera singer, 
+    * Has white hair, 
+    * Is possibly mentally unwell
+   
 ```
+![markdown finish][markdown]
+[markdown] : https://rowinruizendaal.github.io/project-tech/img/markdown.png
