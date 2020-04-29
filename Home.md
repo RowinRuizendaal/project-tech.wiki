@@ -16,5 +16,18 @@ _Writing in Markdown is not that hard!_ (italic)
 
 
 Search for it [Visit Github!](www.rowinruizendaal.nl)
+The Latest News from the **_[BBC](BBC.com/news)_**
+
+![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
+
+![Black cat][Black]
+![Orange cat][Orange]
+[Black]: https://upload.wikimedia.org/wikipedia/commons/a/a3/81_INF_DIV_SSI.jpg
+[Orange]: https://upload.wikimedia.org/wikipedia/commons/a/a3/81_INF_DIV_SSI.jpg
+
+I read this interesting quote the other day:
+> "Her eyes had called him and his soul had leaped at the call. To live, to err, to fall, to triumph, to recreate life out of life!"
+
+Flour, Cheese, Tomatoes, Milk, fries
 
 ```
