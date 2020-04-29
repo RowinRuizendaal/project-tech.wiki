@@ -22,3 +22,32 @@
 3. As a user I want to be able to link my social media account
 4. As a user I want to specify who I am looking for (male | female)
 5. As a user I want to be able to adjust my profile with information about myself
+
+## Benchmark
+
+**List of dating sites**
+1. Tinder: Swipe user cards to the left or right, right = like and left = skip (Free + Premium)
+2. Relatieplanet.nl: uses a overlay of user profiles (quick overview), free and paid versions
+3. Happn: Find people who you have been crossing your path with, free + paid versions
+4. Pepper.nl: Uses overlay of user profiles (Free)
+5. Badoo.com: using the same concept as tinder, people can livestream
+
+**user intentions**
+###### Tinder
+Looking for a date
+Looking for a fun =)
+Looking for a long-term serious relationship
+Looking for someone to talk to (boredness)
+Looking for a long distance relationship
+
+###### Relatieplanet.nl
+Looking for a date
+Connect people with each other above a certain age (30+)
+Looking for a long-term serious relationship
+Looking for serious chat partner
+
+###### Happn
+Looking for a date
+Connect people who you have been crossed path with
+Looking for a long-term serious relationship
+Looking for someone with the same interests
