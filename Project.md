@@ -39,15 +39,33 @@ Looking for a fun =)
 Looking for a long-term serious relationship
 Looking for someone to talk to (boredness)
 Looking for a long distance relationship
+Chat with matches
 
 ###### Relatieplanet.nl
 Looking for a date
 Connect people with each other above a certain age (30+)
 Looking for a long-term serious relationship
 Looking for serious chat partner
+Chat with matches
 
 ###### Happn
 Looking for a date
 Connect people who you have been crossed path with
-Looking for a long-term serious relationship
+Looking for someone with who you can chill with
 Looking for someone with the same interests
+Chat with crushes
+
+###### pepper.nl
+Looking for a date
+Looking for a long-term serious relationship
+Connect people with each other above a certain age (40)
+Looking for someone nearby or longer distance
+Favorite certain persons
+
+###### Badoo.com
+Make a new liverstream which can be seen by other users
+Looking for a date
+Looking for a long-term serious relationship
+Young people uses this app more than older people
+Looking for someone nearby or longer distance
+Find people nearby
