@@ -34,38 +34,70 @@
 
 **user intentions**
 ###### Tinder
-Looking for a date
-Looking for a fun =)
-Looking for a long-term serious relationship
-Looking for someone to talk to (boredness)
-Looking for a long distance relationship
-Chat with matches
+1. Looking for a date
+2. Looking for a fun =)
+3. Looking for a long-term serious relationship
+4. Looking for someone to talk to (boredness)
+5. Looking for a long distance relationship
+6. Chat with matches
 
 ###### Relatieplanet.nl
-Looking for a date
-Connect people with each other above a certain age (30+)
-Looking for a long-term serious relationship
-Looking for serious chat partner
-Chat with matches
+1. Looking for a date
+2. Connect people with each other above a certain age (30+)
+3. Looking for a long-term serious relationship
+4. Looking for serious chat partner
+5. Chat with matches
 
 ###### Happn
-Looking for a date
-Connect people who you have been crossed path with
-Looking for someone with who you can chill with
-Looking for someone with the same interests
-Chat with crushes
+1. Looking for a date
+2. Connect people who you have been crossed path with
+3. Looking for someone with who you can chill with
+4. Looking for someone with the same interests
+5. Chat with crushes
 
 ###### pepper.nl
-Looking for a date
-Looking for a long-term serious relationship
-Connect people with each other above a certain age (40)
-Looking for someone nearby or longer distance
-Favorite certain persons
+1. Looking for a date
+2. Looking for a long-term serious relationship
+3. Connect people with each other above a certain age (40)
+4. Looking for someone nearby or longer distance
+5. Favorite certain persons
 
 ###### Badoo.com
-Make a new liverstream which can be seen by other users
-Looking for a date
-Looking for a long-term serious relationship
-Young people uses this app more than older people
-Looking for someone nearby or longer distance
-Find people nearby
+1. Make a new liverstream which can be seen by other users
+2. Looking for a date
+3. Looking for a long-term serious relationship
+4. Young people uses this app more than older people
+5. Looking for someone nearby or longer distance
+6. Find people nearby
+
+**inventory of user search**
+1. Man looking for woman
+2. Woman looking for man
+3. Woman looking for woman
+4. Man looking for man
+5. Search for people with the same interest as you
+6. Hosting event
+7. Looking for event
+
+**user actions**
+1. Register
+2. Confirm email | SMS
+3. Add information to profile
+4. Upgrade account
+5. Send messages
+6. Send giphy
+7. Send pictures (not on all apps/sites)
+8. receiving messages
+9. Chat with people
+10. Swipe left,right or up
+11. Make a livestream so other people can interact with you in real-time
+
+**playful user interactions**
+1. Swiping
+2. Like
+3. Favorite
+4. Add reation to certain profile pictures
+5. Adding an anthem
+6. Playing an anthem
+
+
