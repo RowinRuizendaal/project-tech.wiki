@@ -101,24 +101,7 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/test.png)
+![Onderzoek1](https://rowinruizendaal.github.io/project-tech/img/test.png)
+![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
+![font](https://rowinruizendaal.github.io/project-tech/img/font-old.PNG)
 
-<!-- ![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
-
-![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
-
-![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
-
-![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG)
-
-![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG)
-
-![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG)
-
-![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG)
-
-![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
-
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG) -->
-
-![Font](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
