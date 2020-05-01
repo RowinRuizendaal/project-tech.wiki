@@ -119,6 +119,6 @@
 
 ![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
 
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG)
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG) -->
 
-![Font](https://rowinruizendaal.github.io/project-tech/img/font.PNG) -->
+![Font](https://rowinruizendaal.github.io/project-tech/img/font.png)
