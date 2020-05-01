@@ -101,7 +101,7 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG# thumbnail bordered)
+![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG)
 ![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
 ![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
 ![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
