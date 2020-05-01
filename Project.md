@@ -121,4 +121,4 @@
 
 ![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG) -->
 
-![Font](https://rowinruizendaal.github.io/project-tech/img/font.png)
+![Font](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
