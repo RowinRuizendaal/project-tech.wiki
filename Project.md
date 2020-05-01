@@ -101,14 +101,14 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG) Tinder onderzoek
-![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG) Relatieplanet onderzoek
-![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG) happn onderzoek
-![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG) Pepper onderzoek
-![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG) badoo onderzoek
-![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG) Tinder device
-![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG) RelatiePlanet device
-![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG) Pepper device
-![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG) Badoo device
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG) Happn device
-![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG) Fonts
+![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG# thumbnail bordered)
+![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
+![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
+![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
+![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG)
+![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG)
+![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG)
+![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG)
+![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG)
+![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
