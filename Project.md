@@ -101,14 +101,14 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG)
-![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
-![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
-![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
-![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG)
-![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG)
-![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG)
-![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG)
-![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG)
-![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
+![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG){: width=150 height=100 style="float:right; padding:16px"}
