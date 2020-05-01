@@ -102,3 +102,13 @@
 
 
 ![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG)
+![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
+![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
+![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
+![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG)
+![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG)
+![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG)
+![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG)
+![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG)
+![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
