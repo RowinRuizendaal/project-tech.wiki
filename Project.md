@@ -101,14 +101,24 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG){ width=50% }
-![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG){ width=50% }
-![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG){ width=50% }
-![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG){ width=50% }
-![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG){ width=50% }
-![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG){ width=50% }
-![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG){ width=50% }
-![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG){ width=50% }
-![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG){ width=50% }
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG){ width=50% }
-![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG){ width=50% }
+![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG)
+
+![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG)
+
+![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG)
+
+![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG)
+
+![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG)
+
+![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG)
+
+![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG)
+
+![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG)
+
+![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG)
+
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG)
+
+![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
