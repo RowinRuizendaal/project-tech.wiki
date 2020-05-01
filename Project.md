@@ -101,14 +101,14 @@
 6. Playing an anthem
 
 
-![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG){: width=150 height=100 style="float:right; padding:16px"}
-![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG){: width=150 height=100 style="float:right; padding:16px"}
+![TinderOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Tinder.PNG) Tinder onderzoek
+![RelatiePlanetOnderzoek](https://rowinruizendaal.github.io/project-tech/img/relatieplanet.PNG) Relatieplanet onderzoek
+![HappnOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Happn.PNG) happn onderzoek
+![PepperOnderzoek](https://rowinruizendaal.github.io/project-tech/img/pepper.PNG) Pepper onderzoek
+![BadooOnderzoek](https://rowinruizendaal.github.io/project-tech/img/Badoo.PNG) badoo onderzoek
+![Tinderdevices](https://rowinruizendaal.github.io/project-tech/img/tinderdevice.PNG) Tinder device
+![RelatiePlanetdevices](https://rowinruizendaal.github.io/project-tech/img/relatieplanetdevice.PNG) RelatiePlanet device
+![Pepperdevices](https://rowinruizendaal.github.io/project-tech/img/pepperdevice.PNG) Pepper device
+![Badoodevices](https://rowinruizendaal.github.io/project-tech/img/Badoodevice.PNG) Badoo device
+![Happndevices](https://rowinruizendaal.github.io/project-tech/img/Happndevice.PNG) Happn device
+![Fonts](https://rowinruizendaal.github.io/project-tech/img/font.PNG) Fonts
