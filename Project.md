@@ -102,6 +102,6 @@
 
 
 ![Onderzoek1](https://rowinruizendaal.github.io/project-tech/img/onderzoek1.png)
-![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/onderzoek2.PNG)
+![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/onderzoek2.png)
 ![font](https://rowinruizendaal.github.io/project-tech/img/fonts.PNG)
 
