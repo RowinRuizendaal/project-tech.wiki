@@ -101,7 +101,7 @@
 6. Playing an anthem
 
 
-![Onderzoek1](https://rowinruizendaal.github.io/project-tech/img/test.png)
-![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/font.PNG)
-![font](https://rowinruizendaal.github.io/project-tech/img/font-old.PNG)
+![Onderzoek1](https://rowinruizendaal.github.io/project-tech/img/onderzoek1.png)
+![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/onderzoek2.PNG)
+![font](https://rowinruizendaal.github.io/project-tech/img/fonts.PNG)
 
