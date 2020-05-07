@@ -105,3 +105,15 @@
 ![Onderzoek2](https://rowinruizendaal.github.io/project-tech/img/onderzoek2.png)
 ![font](https://rowinruizendaal.github.io/project-tech/img/fonts.PNG)
 
+**sources**
+Datingsite Pepper: vind jouw liefde online met dé dating site! (z.d.). Geraadpleegd op 3 mei 2020, van https://www.pepper.nl/
+
+Find the people you’ve crossed paths with. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.happn.com/en/
+
+Meet New People on Badoo, Make Friends, Chat, Flirt. (z.d.). Geraadpleegd op 3 mei 2020, van https://badoo.com
+
+Relatieplanet | De beste datingsite van Nederland. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.relatieplanet.nl/
+
+RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Geraadpleegd van https://www.datingsite-hogeropgeleiden.nl/badoo
+
+Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 3 mei 2020, van https://tinder.com/
