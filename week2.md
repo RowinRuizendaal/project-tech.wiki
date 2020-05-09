@@ -31,12 +31,15 @@ https://rowinruizendaal.github.io/project-tech/static-website/index.html
 ```
 
 Homepage:
+
 ![Homepage](https://rowinruizendaal.github.io/project-tech/img/homepage.png)
 
 Login:
+
 ![Login](https://rowinruizendaal.github.io/project-tech/img/login.png)
 
 Register:
+
 ![Register](https://rowinruizendaal.github.io/project-tech/img/Register.png)
 
 
