@@ -1,3 +1,5 @@
+# Week 1
+
 ## Learn Git
 
 ###### Scenario 1 - Committing files
@@ -16,7 +18,6 @@ git rm => rename file
 git log => view log
 git log => git log --pretty=format:"%h %an %ar - %s"
 ```
-# Welcome to the project-tech wiki!
 
 ## Markup language (lightweight)
 ```
@@ -89,6 +90,12 @@ Flour, Cheese, Tomatoes, Milk, fries
 3. As a user I want to be able to link my social media account
 4. As a user I want to specify who I am looking for (male | female)
 5. As a user I want to be able to adjust my profile with information about myself
+
+**Chosen jobstory:**
+
+When I want to get a nice date, I want to be able to register on a dating platform so I can get to know new people that I could possibly go on a date with. I also want to be able to login to my account on any device & moment.
+
+
 
 ## Benchmark
 
