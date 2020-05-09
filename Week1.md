@@ -1,3 +1,70 @@
+## Learn Git
+
+###### Scenario 1 - Committing files
+```
+git init => Create new project
+git status => get repro changes (status)
+git add * => add files in same directory or else use the / git add img/
+git commit -m "Changes have been made" => use message to let people know what have been changed etc.
+```
+
+###### Scenario 2 - Committing changes
+```
+git diff => compare changes in the working directory
+git mv => delete file
+git rm => rename file
+git log => view log
+git log => git log --pretty=format:"%h %an %ar - %s"
+```
+# Welcome to the project-tech wiki!
+
+## Markup language (lightweight)
+```
+Italics and bold
+_Writing in Markdown is not that hard!_ (italic)
+**I will complete these lessons!** (bold)
+**_If you're thinking to yourself, This is unbelievable, you'd probably be right._** (Italic with bold)
+
+#Header one
+##Header two
+###Header three
+####Header four
+#####Header five
+######Header six
+
+
+Search for it [Visit Github!](www.rowinruizendaal.nl)
+The Latest News from the **_[BBC](BBC.com/news)_**
+
+![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
+
+![Black cat][Black]
+![Orange cat][Orange]
+[Black]: https://upload.wikimedia.org/wikipedia/commons/a/a3/81_INF_DIV_SSI.jpg
+[Orange]: https://upload.wikimedia.org/wikipedia/commons/a/a3/81_INF_DIV_SSI.jpg
+
+I read this interesting quote the other day:
+> "Her eyes had called him and his soul had leaped at the call. To live, to err, to fall, to triumph, to recreate life out of life!"
+
+Flour, Cheese, Tomatoes, Milk, fries
+
+1. Cut the cheese, 
+2. Slice the tomatoes, 
+3. Rub the tomatoes in flour
+
+* Calculus, 
+    * A professor, 
+    * Has no hair, 
+    * Often wears green
+
+* Castafiore,
+    * An opera singer, 
+    * Has white hair, 
+    * Is possibly mentally unwell
+   
+```
+![Markdown](https://rowinruizendaal.github.io/project-tech/img/markdown.png)
+
 # Ideas
 **Basic features**
 1. Check preferences of people => music, dance etc.
@@ -118,3 +185,6 @@ Relatieplanet | De beste datingsite van Nederland. (z.d.). Geraadpleegd op 3 mei
 RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Geraadpleegd van https://www.datingsite-hogeropgeleiden.nl/badoo
 
 Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 3 mei 2020, van https://tinder.com/
+
+
+
