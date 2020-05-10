@@ -4,15 +4,16 @@
 
 When I want to get a nice date, I want to be able to register on a dating platform so I can get to know new people that I could possibly go on a date with. I also want to be able to login to my account on any device & moment.
 
-## What do i need for my jobstory?
+## What do I need for my job story (tech-talk)?
 
 * Login safely
-* After succesful login the user will be redirected to their profile account
+* After successful login, the user will be redirected to their profile account
 * Database connection
 * Maybe hashing passwords with salt or any other methods
-* Security for example: SQL injection
+* Security, for example, SQL injection
 * Getting information from either a GET or POST request to send it to the database
-* Database tabels/rows (MongoDB or mysql)
+* Database tables/rows (MongoDB or MySQL)
+* Making sessions with browsers
 
 
 ## My first design ideas
@@ -23,12 +24,12 @@ This is my first design for my dating app feature, I've designed this in a short
 
 
 
-## What have i build so far
+## What have I build so far
 
-if you want it to check it for yourself you can go this this url:
-```
-https://rowinruizendaal.github.io/project-tech/static-website/index.html
-```
+if you want it to check it for yourself you can go this URL:
+
+[Visit my static page]: https://rowinruizendaal.github.io/project-tech/static-website/index.html
+
 
 Homepage:
 
