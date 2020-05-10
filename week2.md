@@ -28,7 +28,7 @@ This is my first design for my dating app feature, I've designed this in a short
 
 if you want it to check it for yourself you can go this URL:
 
-[Visit my static page]: https://rowinruizendaal.github.io/project-tech/static-website/index.html
+[Visit page!](https://rowinruizendaal.github.io/project-tech/static-website/index.html)
 
 
 Homepage:
