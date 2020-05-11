@@ -118,5 +118,7 @@ The querySelector method (without the All part) works in a similar way. This one
 **sources**
 
 Berners-Lee, T. (z.d.). JavaScript and the Browser :: Eloquent JavaScript. Geraadpleegd op 11 mei 2020, van https://eloquentjavascript.net/13_browser.html
+
 Marketingtermen. (z.d.). Wat is progressive enhancement? Geraadpleegd op 11 mei 2020, van https://www.marketingtermen.nl/begrip/progressive-enhancement
+
 Nietzsche, F. (z.d.). The Document Object Model :: Eloquent JavaScript. Geraadpleegd op 11 mei 2020, van https://eloquentjavascript.net/14_dom.html#c_mDHDYNTxd7
