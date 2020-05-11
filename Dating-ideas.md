@@ -16,7 +16,7 @@
 4. Meet each other
 5. Share stories with each other
 
-**Jobstory**
+**Short jobstory (brainstorming)**
 1. As a user I want to meet people who live within a radius of 30 km from me
 2. As a user, I want to talk to people I've been matched with
 3. As a user I want to be able to link my social media account
