@@ -85,17 +85,17 @@
 
 **sources**
 
-Datingsite Pepper: vind jouw liefde online met dé dating site! (z.d.). Geraadpleegd op 3 mei 2020, van https://www.pepper.nl/
+Datingsite Pepper: vind jouw liefde online met dé dating site! (z.d.). Retrieved on 3 may 2020, from https://www.pepper.nl/
 
-Find the people you’ve crossed paths with. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.happn.com/en/
+Find the people you’ve crossed paths with. (z.d.). Retrieved on 3 may 2020, from https://www.happn.com/en/
 
-Meet New People on Badoo, Make Friends, Chat, Flirt. (z.d.). Geraadpleegd op 3 mei 2020, van https://badoo.com
+Meet New People on Badoo, Make Friends, Chat, Flirt. (z.d.). Retrieved on 3 may 2020, from https://badoo.com
 
-Relatieplanet | De beste datingsite van Nederland. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.relatieplanet.nl/
+Relatieplanet | De beste datingsite van Nederland. (z.d.). Retrieved on 3 may 2020, from https://www.relatieplanet.nl/
 
-RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Geraadpleegd van https://www.datingsite-hogeropgeleiden.nl/badoo
+RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Retrieved from  https://www.datingsite-hogeropgeleiden.nl/badoo
 
-Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 3 mei 2020, van https://tinder.com/
+Tinder | Match. Chat. Date. (z.d.). Retrieved on 3 may 2020, from van https://tinder.com/
 
 
 
