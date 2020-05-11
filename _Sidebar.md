@@ -1,5 +1,5 @@
 **Week 1**
-* [Benchmark research](https://github.com/Vuurvos1/projectTech/wiki/Benchmark)
+* [Benchmark research](https://github.com/RowinRuizendaal/project-tech/wiki/benchmark)
 * [Dating ideas](https://github.com/Vuurvos1/projectTech/wiki/Dating-Ideas)
 
 **Week 2**
