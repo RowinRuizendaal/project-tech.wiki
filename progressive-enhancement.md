@@ -34,7 +34,7 @@ By applying progressive enhancement in the development of a website when designi
 **Read**
 
 **Chapter 13: JavaScript And The Browser**
-```
+
 For example, the Hypertext Transfer Protocol (HTTP) is a protocol for retrieving named resources (chunks of information, such as web pages or pictures). It specifies that the side making the request should start with a line like this, naming the resource and the version of the protocol that it is trying to use:
 
 GET /index.html HTTP/1.1
@@ -43,15 +43,17 @@ The Transmission Control Protocol (TCP) is a protocol that addresses this proble
 
 A TCP connection works as follows: one computer must be waiting, or listening, for other computers to start talking to it. To be able to listen for different kinds of communication at the same time on a single machine, each listener has a number (called a port) associated with it. Most protocols specify which port should be used by default. For example, when we want to send an email using the SMTP protocol, the machine through which we send it is expected to be listening on port 25.
 
+```
   http://eloquentjavascript.net/13_browser.html
  |      |                      |               |
  protocol       server               path
 ```
+
  It was fun to read this chapter since alot of things are recognizable from my IT study.
 
 
 **Chapter 14: The Document Object Model**
-```
+
 The global binding document gives us access to these objects. Its documentElement property refers to the object representing the <html> tag. Since every HTML document has a head and a body, it also has head and body properties, pointing at those elements.
 
 We call a data structure a tree when it has a branching structure, has no cycles (a node may not contain itself, directly or indirectly), and has a single, well-defined root. In the case of the DOM, document.documentElement serves as the root.
@@ -60,6 +62,7 @@ As an example of this poor integration, consider the childNodes property that el
 
 When dealing with a nested data structure like this one, recursive functions are often useful. The following function scans a document for text nodes containing a given string and returns true when it has found one:
 
+```
 function talksAbout(node, string) {
   if (node.nodeType == Node.ELEMENT_NODE) {
     for (let i = 0; i < node.childNodes.length; i++) {
@@ -75,11 +78,12 @@ function talksAbout(node, string) {
 
 console.log(talksAbout(document.body, "book"));
 // → true
-
+```
 
 Because childNodes is not a real array, we cannot loop over it with for/of and have to run over the index range using a regular for loop or use Array.from.
 The nodeValue property of a text node holds the string of text that it represents.
 
+```
 <p>The <img src="img/cat.png" alt="Cat"> in the
   <img src="img/hat.png" alt="Hat">.</p>
 
@@ -97,6 +101,7 @@ The nodeValue property of a text node holds the string of text that it represent
     }
   }
 </script>
+```
 
 The main reason I introduced selector syntax—the notation used in style sheets to determine which elements a set of styles apply to—is that we can use this same mini-language as an effective way to find DOM elements.
 
@@ -105,7 +110,7 @@ The querySelectorAll method, which is defined both on the document object and on
 Unlike methods such as getElementsByTagName, the object returned by querySelectorAll is not live. It won’t change when you change the document. It is still not a real array, though, so you still need to call Array.from if you want to treat it like one.
 
 The querySelector method (without the All part) works in a similar way. This one is useful if you want a specific, single element. It will return only the first matching element or null when no element matches.
-```
+
 
 
 
