@@ -4,3 +4,4 @@
 
 **Week 2**
 * [Style guide](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
+* [Progressive Enhancement](https://github.com/RowinRuizendaal/project-tech/wiki/progressive-enhancement)
