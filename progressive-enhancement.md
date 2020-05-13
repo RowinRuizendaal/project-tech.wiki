@@ -4,11 +4,11 @@
 
 Progressive enhancement is a principle in web development that ensures that websites and web applications using modern technologies will still work in browsers that do not support these functions.
 
-In progressive enhancement, a website or web application first develops a basic version that works entirely for visitors with outdated browsers, functional limitations, surfing while they have disabled certain techniques such as JavaScript, deviating devices and screen resolutions or with a slow connection. Additional functionality that enriches the user experience and the operation of the user interface is added as a layer on top of the basic version.
+In progressive enhancement, a website or web application first develops a basic version that works entirely for visitors with outdated browsers, functional limitations, surfing while they have disabled certain techniques such as JavaScript, deviating devices and screen resolutions, or with a slow connection. Additional functionality that enriches the user experience and the operation of the user interface is added as a layer on top of the basic version.
 
-Users with mobile devices such as smartphones can encounter limitations when using 'normal' websites. Think of smaller screens, slower internet connections and the absence of a mouse pointer. Not long ago, mobile visitors and users on the web invariably had to settle for a greatly reduced user experience, unless a separate mobile version of a visited website was offered.
+Users with mobile devices such as smartphones can encounter limitations when using 'normal' websites. Think of smaller screens, slower internet connections, and the absence of a mouse pointer. Not long ago, mobile visitors and users on the web invariably had to settle for a greatly reduced user experience, unless a separate mobile version of a visited website was offered.
 
-By applying progressive enhancement in the development of a website when designing and writing the source code and layout code, one product can be created that offers an equal experience for all visitors. Partly by applying the principles of responsive web design, the same product can respond to the advantages and limitations of different hardware, software and connections.
+By applying progressive enhancement in the development of a website when designing and writing the source code and layout code, one product can be created that offers an equal experience for all visitors. Partly by applying the principles of responsive web design, the same product can respond to the advantages and limitations of different hardware, software, and connections.
 
 
 **Elements by tag name exercises**
@@ -49,7 +49,7 @@ A TCP connection works as follows: one computer must be waiting, or listening, f
  protocol       server               path
 ```
 
- It was fun to read this chapter since alot of things are recognizable from my IT study.
+ It was fun to read this chapter since a lot of things are recognizable from my IT study.
 
 
 **Chapter 14: The Document Object Model**

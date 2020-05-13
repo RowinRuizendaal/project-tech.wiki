@@ -5,10 +5,10 @@
 
 **List of dating sites**
 1. Tinder: Swipe user cards to the left or right, right = like and left = skip (Free + Premium)
-2. Relatieplanet.nl: uses a overlay of user profiles (quick overview), free and paid versions
+2. Relatieplanet.nl: uses an overlay of user-profiles (quick overview), free and paid versions
 3. Happn: Find people who you have been crossing your path with, free + paid versions
-4. Pepper.nl: Uses overlay of user profiles (Free)
-5. Badoo.com: using the same concept as tinder, people can livestream
+4. Pepper.nl: Uses overlay of user-profiles (Free)
+5. Badoo.com: using the same concept as tinder, people can live stream
 
 **user intentions**
 ###### Tinder
@@ -16,14 +16,14 @@
 2. Looking for a fun =)
 3. Looking for a long-term serious relationship
 4. Looking for someone to talk to (boredness)
-5. Looking for a long distance relationship
+5. Looking for a long-distance relationship
 6. Chat with matches
 
 ###### Relatieplanet.nl
 1. Looking for a date
 2. Connect people with each other above a certain age (30+)
 3. Looking for a long-term serious relationship
-4. Looking for serious chat partner
+4. Looking for a serious chat partner
 5. Chat with matches
 
 ###### Happn
@@ -41,18 +41,18 @@
 5. Favorite certain persons
 
 ###### Badoo.com
-1. Make a new liverstream which can be seen by other users
+1. Make a new live stream which can be seen by other users
 2. Looking for a date
 3. Looking for a long-term serious relationship
-4. Young people uses this app more than older people
+4. Young people use this app more than older people
 5. Looking for someone nearby or longer distance
 6. Find people nearby
 
 **inventory of user search**
-1. Man looking for woman
-2. Woman looking for man
-3. Woman looking for woman
-4. Man looking for man
+1. Man looking for a woman
+2. Woman looking for a man
+3. Woman looking for a woman
+4. Man looking for a man
 5. Search for people with the same interest as you
 6. Hosting event
 7. Looking for event
@@ -67,14 +67,14 @@
 7. Send pictures (not on all apps/sites)
 8. receiving messages
 9. Chat with people
-10. Swipe left,right or up
-11. Make a livestream so other people can interact with you in real-time
+10. Swipe left, right or up
+11. Make a live stream so other people can interact with you in real-time
 
 **playful user interactions**
 1. Swiping
 2. Like
 3. Favorite
-4. Add reation to certain profile pictures
+4. Add reaction to certain profile pictures
 5. Adding an anthem
 6. Playing an anthem
 
@@ -85,17 +85,17 @@
 
 **sources**
 
-Datingsite Pepper: vind jouw liefde online met dé dating site! (z.d.). Geraadpleegd op 3 mei 2020, van https://www.pepper.nl/
+Datingsite Pepper: vind jouw liefde online met dé dating site! (z.d.). Retrieved on 3 may 2020, from https://www.pepper.nl/
 
-Find the people you’ve crossed paths with. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.happn.com/en/
+Find the people you’ve crossed paths with. (z.d.). Retrieved on 3 may 2020, from https://www.happn.com/en/
 
-Meet New People on Badoo, Make Friends, Chat, Flirt. (z.d.). Geraadpleegd op 3 mei 2020, van https://badoo.com
+Meet New People on Badoo, Make Friends, Chat, Flirt. (z.d.). Retrieved on 3 may 2020, from https://badoo.com
 
-Relatieplanet | De beste datingsite van Nederland. (z.d.). Geraadpleegd op 3 mei 2020, van https://www.relatieplanet.nl/
+Relatieplanet | De beste datingsite van Nederland. (z.d.). Retrieved on 3 may 2020, from https://www.relatieplanet.nl/
 
-RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Geraadpleegd van https://www.datingsite-hogeropgeleiden.nl/badoo
+RNG Media, St. Antonielaan 160, 6821GK Arnhem. (z.d.). Badoo app [Foto]. Retrieved from  https://www.datingsite-hogeropgeleiden.nl/badoo
 
-Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 3 mei 2020, van https://tinder.com/
+Tinder | Match. Chat. Date. (z.d.). Retrieved on 3 may 2020, from van https://tinder.com/
 
 
 
