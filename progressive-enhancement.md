@@ -114,6 +114,9 @@ The querySelector method (without the All part) works in a similar way. This one
 
 
 
+![group1](https://rowinruizendaal.github.io/project-tech/img/all-in-1.jpg)
+
+
 
 
 
