@@ -113,6 +113,9 @@ The querySelector method (without the All part) works in a similar way. This one
 
 
 
+In the following image, you will see how I am going to use progressive enhancement,
+In the first section you will see my dating app feature containing only HTML, after that you will see my dating app feature with HTML & css and as
+final you will see my dating app feature with HTML, CSS & javascript
 
 ![group1](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/all-in-1.jpg)
 
