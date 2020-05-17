@@ -127,7 +127,7 @@ Happy flow:
 ![happyflow](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/happy-flow.png)
 
 Error state:
-![Error state](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/error state.png)
+![Errorstate](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/error state.png)
 
 
 
