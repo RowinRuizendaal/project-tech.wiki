@@ -119,6 +119,17 @@ final you will see my dating app feature with HTML, CSS & javascript
 
 ![group1](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/all-in-1.jpg)
 
+Wireflow:
+![wireflow](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/Wireflow.png)
+
+Happy flow:
+![happyflow](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/happy-flow.png)
+
+Error state:
+![Error state](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/error state.png)
+
+
+
 
 
 
