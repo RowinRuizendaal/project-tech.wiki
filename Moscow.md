@@ -36,6 +36,7 @@ Connection with the database to verify certain persons (Login)
 #### Could haves:
 
 Adding a administrator who have right's to all registered members.
+
 Adding a mechanism wich allow the Administrator to kick or ban people based on reports 
 
 
@@ -43,4 +44,3 @@ Adding a mechanism wich allow the Administrator to kick or ban people based on r
 
 Adding graphs which are showing diffrent data
 
-deze eisen zullen in dit project niet aan bod komen maar kunnen in de toekomst, bij een vervolgproject, interessant zijn.
