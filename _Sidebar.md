@@ -1,4 +1,4 @@
-**Front-end**
+**Front-end | Project Tech**
 * [Benchmark research](https://github.com/RowinRuizendaal/project-tech/wiki/benchmark)
 * [Dating ideas](https://github.com/RowinRuizendaal/project-tech/wiki/Dating-Ideas)
 * [Styleguide](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
