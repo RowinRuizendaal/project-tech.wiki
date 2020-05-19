@@ -24,9 +24,9 @@ The user is able to login within the platform.
 
 The profiles are being stored in the database
 
-Dating app will be running with node
+The dating app will be running with node
 
-Connection with the database to verify certain persons (Login)
+Connection with the database to verify certain persons (Log in)
 
 
 #### Should haves:
@@ -35,12 +35,12 @@ Connection with the database to verify certain persons (Login)
 
 #### Could haves:
 
-Adding a administrator who have right's to all registered members.
+Adding an administrator who has rights to all registered members.
 
-Adding a mechanism wich allow the Administrator to kick or ban people based on reports 
+Adding a mechanism which allows the Administrator to kick or ban people based on reports 
 
 
 #### Won't haves:
 
-Adding graphs which are showing diffrent data
+Adding graphs which are showing different data
 
