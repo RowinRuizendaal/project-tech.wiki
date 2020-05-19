@@ -19,22 +19,28 @@ When I want to get a nice date, I want to be able to register on a dating platfo
 #### Must have:
 
 The user is able to register within the platform.
+
 The user is able to login within the platform.
 
-deze eisen (requirements) moeten in het eindresultaat terugkomen, zonder deze eisen is het product niet bruikbaar;
+The profiles are being stored in the database
+
+Dating app will be running with node
+
+Connection with the database to verify certain persons (Login)
 
 
 #### Should haves:
 
-deze eisen zijn zeer gewenst, maar zonder is het product wel bruikbaar;
+
 
 #### Could haves:
 
 Adding a administrator who have right's to all registered members.
 Adding a mechanism wich allow the Administrator to kick or ban people based on reports 
 
+
 #### Won't haves:
 
-Adding graphs
+Adding graphs which are showing diffrent data
 
 deze eisen zullen in dit project niet aan bod komen maar kunnen in de toekomst, bij een vervolgproject, interessant zijn.
