@@ -1,4 +1,4 @@
-**Desk research**
+**Jobstory**
 
 When I want to get a nice date, I want to be able to register on a dating platform so I can get to know new people that I could possibly go on a date with. I also want to be able to login to my account on any device & moment.
 
