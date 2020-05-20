@@ -60,6 +60,17 @@ Extensions:
 
 ## Packages
 
+[Express](https://www.npmjs.com/package/express)
+
+[Request](https://www.npmjs.com/package/request)
+
+[Async](https://www.npmjs.com/package/async)
+
+[Chalk](https://www.npmjs.com/package/chalk) (Awesome)
+
+[socket IO](https://www.npmjs.com/package/socket.io)
+
+
 ## Template engines
 
 
