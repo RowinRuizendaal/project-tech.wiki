@@ -1,6 +1,6 @@
 **Front-end | Project Tech**
 * [Benchmark research](https://github.com/RowinRuizendaal/project-tech/wiki/benchmark)
-* [Dating ideas](https://github.com/RowinRuizendaal/project-tech/wiki/Dating-Ideas)
+* [Dating ideas | Design patterns](https://github.com/RowinRuizendaal/project-tech/wiki/Dating-Ideas)
 * [Styleguide](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
 * [Progressive Enhancement | Codeplan](https://github.com/RowinRuizendaal/project-tech/wiki/progressive-enhancement)
 * [Wireflow | Wireframe](https://github.com/RowinRuizendaal/project-tech/wiki/wireflow)

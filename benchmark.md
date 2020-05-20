@@ -78,28 +78,6 @@
 5. Adding an anthem
 6. Playing an anthem
 
-**Design patterns for my job story**
-
-1. pepper.nl 
-    register => using the whole screen to register, White background
-    Responsive disclosure => Firstname, Email to go to the next step. Continued by Password,
-    Followed by: Male/female, Birthday, Country, Zip code, Profession, Study, How tall are you, Smoking?, Children?, Children wish? Are you looking for a male or female?, Minium age of partner?, maximum age of partner?, Someone who smokes?, Someone who has children? Upload pictures
-
-2. Tinder 
-    register => using the whole screen to register, White background
-    Responsive disclosure => Telephone number, First name, Last name, Profession/study, upload pictures
-
-3. Relatieplanet.nl 
-    register => using the whole screen to register, White background
-    No responsive disclosure => E-mail, Password, Birthday
-
-4. Relatieplanet.nl 
-    register => using the whole screen to register, White background
-    No responsive disclosure => E-mail, Password, Birthday
-
-5. Badoo.com 
-    register => using the whole screen to register, White background
-    Responsive disclosure => Are you male/female?, Are you looking for a male/female?, Name, Profession
 
 
 
