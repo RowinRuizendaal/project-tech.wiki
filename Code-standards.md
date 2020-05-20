@@ -1,4 +1,4 @@
-# Reseach
+# Research
 
 ## Linters
 
@@ -16,12 +16,12 @@ Comes loaded with sensible defaults, but allows for a lot more configuration tha
 3. ESLint
 An extremely configurable linter that also supports JSX and can autoformat scripts to match your preferred code formatting style.
 
-As a coder I love plugins/extensions etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as AirBNB, Google or even my own coding style! Configureing this lint is a piece of cake since the documentation is great and avaiable for developers.
+As a coder, I love plugins/extensions etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as Airbnb, Google, or even my own coding style! Configuring this lint is a piece of cake since the documentation is great and available for developers.
 
 
 ## Editors | Extensions
 
-Avaiable editors:
+Available editors:
 
 1. Visual studio code
 2. Atom
@@ -29,7 +29,7 @@ Avaiable editors:
 4. Brackets
 
 Visual studio code key features:
-1. Open source
+1. Open-source
 2. Built-in Git
 3. in-editor debugging
 4. large library of extensions and plugins
@@ -42,7 +42,7 @@ Atom key features:
 4. Incredibly passionate community
 
 Sublime key features:
-1. Goto Anything (lightning fast search/shortcuts)
+1. Goto Anything (lightning-fast search/shortcuts)
 2. Command Palette
 3. Keyboard shortcuts make everything smoother
 4. Split Editing
@@ -55,8 +55,8 @@ Brackets key features:
 4. JavaScript refactoring
 
 
-I am going to use studio visual code, because it has a good rating from the people who are coding, besides that visual studio code has a bunch of extensions and intergrations.
-In the past i've worked with visual studio code without any problems. So that is why I am going to use Studio visual code.
+I am going to use studio visual code, because it has a good rating from the people who are coding, besides that visual studio code has a bunch of extensions and integrations.
+In the past, I've worked with visual studio code without any problems. So that is why I am going to use Studio visual code.
 
 Extensions:
 
@@ -72,7 +72,7 @@ Extensions:
 
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 
-These extensions are all great, but unfortunately i dont use chrome that much so I wont be able to check out the debugger for chrome allthough I can try to use it when I am walking against a bug. Vscode-icons helps me to get a better overview, giving a quick look at my folder structure. ESLint enforces me to write better code :D
+These extensions are all great, but unfortunately, I don't use chrome that much so I won't be able to check out the debugger for chrome although I can try to use it when I am walking against a bug. Vscode-icons helps me to get a better overview, giving a quick look at my folder structure. ESLint enforces me to write better code :D
 
 
 ## Packages
@@ -91,7 +91,7 @@ These extensions are all great, but unfortunately i dont use chrome that much so
 
 [Body-parser](https://www.npmjs.com/package/body-parser)
 
-These packages are great, Express is a must have, Request can helps me to make http calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is a awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interessting package for sure.node
+These packages are great, Express is a must-have, Request can help me to make HTTP calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is an awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interesting package for sure.node
 
 ## Template engines
 
@@ -104,7 +104,7 @@ These packages are great, Express is a must have, Request can helps me to make h
 [handlebarsjs](https://handlebarsjs.com/guide/)
 
 
-For the template engines I had no idea what kinds of engines there were, so this research was intressting for me, I found out that EJS and handlebars were popular, after trying them both out I decided that EJS was the engine to go for, it fits my needs. Handlebars is a great engine but I ran into some things.
+For the template engines, I had no idea what kinds of engines there were, so this research was interesting for me, I found out that EJS and handlebars were popular, after trying them both out I decided that EJS was the engine to go for, it fits my needs. Handlebar is a great engine but I ran into some things.
 
 
 ## Resources:
