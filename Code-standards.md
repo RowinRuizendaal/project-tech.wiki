@@ -2,6 +2,23 @@
 
 ## Linters
 
+Popular linters:
+
+1. JSLint
+
+Highly opinionated and based on Douglas Crockford’s Javascript: The Good Parts, it does not allow for much configuration. 
+
+
+2. JSHint
+
+Comes loaded with sensible defaults, but allows for a lot more configuration than JSLint.
+
+3. ESLint
+An extremely configurable linter that also supports JSX and can autoformat scripts to match your preferred code formatting style.
+
+As a coder I love plugins/extensions etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as AirBNB, Google or even my own coding style! Configureing this lint is a piece of cake since the documentation is great and avaiable for developers.
+
+
 ## Editors | Extensions
 
 Avaiable editors:
@@ -55,7 +72,7 @@ Extensions:
 
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 
-
+These extensions are all great, but unfortunately i dont use chrome that much so I wont be able to check out the debugger for chrome allthough I can try to use it when I am walking against a bug. Vscode-icons helps me to get a better overview, giving a quick look at my folder structure. ESLint enforces me to write better code :D
 
 
 ## Packages
@@ -70,11 +87,32 @@ Extensions:
 
 [socket IO](https://www.npmjs.com/package/socket.io)
 
+[MongoDB](https://www.npmjs.com/package/mongodb)
+
+[Body-parser](https://www.npmjs.com/package/body-parser)
+
+These packages are great, Express is a must have, Request can helps me to make http calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is a awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interessting package for sure.node
 
 ## Template engines
 
+[EJS](https://www.npmjs.com/package/ejs)
+
+[Hulk-Hogan](https://www.npmjs.com/package/hulk-hogan) (Aweomse engine name lol)
+
+[Pug](https://www.npmjs.com/package/pug)
+
+[handlebarsjs](https://handlebarsjs.com/guide/)
+
+
+For the template engines I had no idea what kinds of engines there were, so this research was intressting for me, I found out that EJS and handlebars were popular, after trying them both out I decided that EJS was the engine to go for, it fits my needs. Handlebars is a great engine but I ran into some things.
 
 
 ## Resources:
+
+gomakethings. (2018, September 28). JavaScript Linters. Retrieved May 20, 2020, from https://gomakethings.com/javascript-linters/
+
+handlebarsjs. (n.d.). Template Engines. Retrieved May 20, 2020, from https://expressjs.com/en/resources/template-engines.html
+
+Ivanovs, A. (2019, June 28). Alex Ivanovs. Retrieved May 20, 2020, from https://colorlib.com/wp/npm-packages-node-js/
 
 Keeton, B. J. (2019, February 26). The 11 Best Code Editors for 2019. Retrieved May 20, 2020, from https://www.elegantthemes.com/blog/resources/best-code-editors
