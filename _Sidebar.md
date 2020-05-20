@@ -5,6 +5,7 @@
 * [Progressive Enhancement | Codeplan](https://github.com/RowinRuizendaal/project-tech/wiki/progressive-enhancement)
 * [Wireflow | Wireframe](https://github.com/RowinRuizendaal/project-tech/wiki/wireflow)
 * [Moscow](https://github.com/RowinRuizendaal/project-tech/wiki/Moscow)
+* [Code Standards](https://github.com/RowinRuizendaal/project-tech/wiki/Code-standards)
 
 
 **Backend**
