@@ -4,15 +4,15 @@
 
 Linting is commonly used to enforce a consistent 'code style', what do we mean by that?
 
-By using the lint your editor will give feedback on how you wrote your code, by getting these suggestions you will automaticly write code diffrent then before
+By using the lint your editor will give feedback on how you wrote your code, by getting these suggestions you will automatically write code different than before
 
-How can you integrate these tools in your own project?
+How can you integrate these tools into your own project?
 
-Integrating a linter can be diffent for every editor or project, but if you are using visual studio code you can install an extension from the editor itself or you can install ESLint from your npm, pick a style that you are cool with and start coding.
+Integrating a linter can be different for every editor or project, but if you are using visual studio code you can install an extension from the editor itself or you can install ESLint from your npm, pick a style that you are cool with and start coding.
 
-What are the difference between syntax and stylistic errors?
+What is the difference between syntax and stylistic errors?
 
-With a stylistic error you can understand the intention of someone/something, alltough it sounds or seems strange.
+With a stylistic error you can understand the intention of someone/something, although it sounds or seems strange.
 
 A syntax error is an error that occurs when you made a mistake in writing your code for example:
 
@@ -20,18 +20,18 @@ A syntax error is an error that occurs when you made a mistake in writing your c
 uncaught SyntaxError: Unexpected token :
 ```
 
-This reffers that the code that we wrote has an unexpected token of ':'
+This refers that the code that we wrote has an unexpected token of ':'
 
 Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
 
 
 
 
-Popular linters:
+### Popular linters:
 
 1. JSLint
 
-Highly opinionated and based on Douglas Crockford’s Javascript: The Good Parts, it does not allow for much configuration. 
+Highly opinionated and based on Douglas Crockford’s Javascript: The Good Parts, it does not allow for many configurations. 
 
 
 2. JSHint
@@ -41,7 +41,7 @@ Comes loaded with sensible defaults, but allows for a lot more configuration tha
 3. ESLint
 An extremely configurable linter that also supports JSX and can autoformat scripts to match your preferred code formatting style.
 
-As a coder, I love plugins/extensions etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as Airbnb, Google, or even my own coding style! Configuring this lint is a piece of cake since the documentation is great and available for developers.
+As a coder, I love plugins/extensions, etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as Airbnb, Google, or even my own coding style! Configuring this lint is a piece of cake since the documentation is great and available for developers.
 
 
 ## Editors | Extensions
