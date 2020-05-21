@@ -37,6 +37,8 @@ Person B : myfunction = (p1, p2) => {
 
 ```
 
+As we can see the functions are the same, but are written differently with a linter we can define how we make functions for example.
+
 
 
 
