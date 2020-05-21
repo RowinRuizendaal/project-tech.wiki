@@ -2,7 +2,7 @@
 
 ## Linters
 
-Linting is commonly used to enforce a consistent 'code style', what do we mean by that?
+**Linting is commonly used to enforce a consistent 'code style', what do we mean by that?**
 
 By using the lint your editor will give feedback on how you wrote your code, by getting these suggestions you will automatically write code different than before
 
