@@ -8,7 +8,7 @@ By using the lint your editor will give feedback on how you wrote your code, by 
 
 **How can you integrate these tools into your own project?**
 
-Integrating a linter can be different for every editor or project, but if you are using visual studio code you can install an extension from the editor itself or you can install ESLint from your npm, pick a style that you are cool with and start coding.
+Integrating a linter can be different for every editor or project, but if you are using visual studio code you can install an extension from the editor itself & install ESLint from your npm, pick a style that you are cool with and start coding. (eslint init)
 
 **What is the difference between syntax and stylistic errors?**
 
