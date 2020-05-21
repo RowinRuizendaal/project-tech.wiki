@@ -6,11 +6,11 @@
 
 By using the lint your editor will give feedback on how you wrote your code, by getting these suggestions you will automatically write code different than before
 
-How can you integrate these tools into your own project?
+**How can you integrate these tools into your own project?**
 
 Integrating a linter can be different for every editor or project, but if you are using visual studio code you can install an extension from the editor itself or you can install ESLint from your npm, pick a style that you are cool with and start coding.
 
-What is the difference between syntax and stylistic errors?
+**What is the difference between syntax and stylistic errors?**
 
 With a stylistic error you can understand the intention of someone/something, although it sounds or seems strange.
 
@@ -22,7 +22,20 @@ uncaught SyntaxError: Unexpected token :
 
 This refers that the code that we wrote has an unexpected token of ':'
 
-Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
+**Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?**
+
+The benefits of using a linter in a project are that everyone will code on the same way, you can customize the editor to your own preferences for example:
+
+```js
+Person a : Function myfunction(p1, p2) {
+            Return p1 * p2;
+}
+
+Person B : myfunction = (p1, p2) => {
+            return p1 * p2;
+}
+
+```
 
 
 
