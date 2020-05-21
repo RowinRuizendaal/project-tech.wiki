@@ -2,6 +2,31 @@
 
 ## Linters
 
+Linting is commonly used to enforce a consistent 'code style', what do we mean by that?
+
+By using the lint your editor will give feedback on how you wrote your code, by getting these suggestions you will automaticly write code diffrent then before
+
+How can you integrate these tools in your own project?
+
+Integrating a linter can be diffent for every editor or project, but if you are using visual studio code you can install an extension from the editor itself or you can install ESLint from your npm, pick a style that you are cool with and start coding.
+
+What are the difference between syntax and stylistic errors?
+
+With a stylistic error you can understand the intention of someone/something, alltough it sounds or seems strange.
+
+A syntax error is an error that occurs when you made a mistake in writing your code for example:
+
+```
+uncaught SyntaxError: Unexpected token :
+```
+
+This reffers that the code that we wrote has an unexpected token of ':'
+
+Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
+
+
+
+
 Popular linters:
 
 1. JSLint
