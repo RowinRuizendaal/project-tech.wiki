@@ -11,6 +11,16 @@ Users with mobile devices such as smartphones can encounter limitations when usi
 By applying progressive enhancement in the development of a website when designing and writing the source code and layout code, one product can be created that offers an equal experience for all visitors. Partly by applying the principles of responsive web design, the same product can respond to the advantages and limitations of different hardware, software, and connections.
 
 
+**My progressive enhancement**
+
+In the following image, you will see how I am going to use progressive enhancement,
+In the first section, you will see my dating app feature containing only HTML, after that, you will see my dating app feature with HTML & CSS and as
+final you will see my dating app feature with HTML, CSS & javascript
+
+![group1](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/all-in-1.jpg)
+
+
+
 **Elements by tag name exercises**
 ```
   function byTagName(node, tagName) {
@@ -111,13 +121,6 @@ Unlike methods such as getElementsByTagName, the object returned by querySelecto
 
 The querySelector method (without the All part) works in a similar way. This one is useful if you want a specific, single element. It will return only the first matching element or null when no element matches.
 
-**My progressive enhancement**
-
-In the following image, you will see how I am going to use progressive enhancement,
-In the first section, you will see my dating app feature containing only HTML, after that, you will see my dating app feature with HTML & CSS and as
-final you will see my dating app feature with HTML, CSS & javascript
-
-![group1](https://rowinruizendaal.github.io/project-tech/img/progressive-enhancement/all-in-1.jpg)
 
 
 
