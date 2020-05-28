@@ -94,3 +94,77 @@ const ages = [];for(let i = 0; i < birthYear.length; i++) {
 }// prints [ 43, 21, 16, 23, 33 ]
 console.log(ages);
 ```
+
+```js
+const animals = [
+  {
+    name: 'Hansie',
+    species: 'dog',
+    cost: 45
+  },
+  {
+    name: 'Joopie',
+    species: 'dog',
+    cost: 22
+  },
+  {
+    name: 'Beppy',
+    species: 'fish',
+    cost: 10
+  },
+  {
+    name: 'Sem',
+    species: 'fish',
+    cost: 10
+  },
+  {
+    name: 'Lolita',
+    species: 'dog',
+    cost: 60
+  }, 
+  {
+    name: 'Fluffybeans',
+    species: 'pig',
+    cost: 20
+  },
+  {
+    name: 'BearFluf',
+    species: 'pig',
+    cost: 15
+  },
+  {
+    name: 'Manke Neel',
+    species: 'dog',
+    cost: 1
+  }
+];
+
+function mapspecies(input) {
+  let species = [];
+  input.map((i) => species.push(i.species));
+  return species;
+}
+
+const filterdogs = animals.filter(animal => {
+  return animal.species === 'dog';
+})
+
+const reduce = mapspecies(animals).reduce((species, animal) => {
+  if (animal in species) {
+    species[animal]++;
+  } else {
+    species[animal] = 1;
+  }
+  return species;
+}, {});
+
+
+
+
+console.log(mapspecies(animals));
+console.log(filterdogs);
+console.log(reduce);
+```
+
+
+[codepen](https://codepen.io/ruizenr1/pen/PoPvPJO?editors=1111)
