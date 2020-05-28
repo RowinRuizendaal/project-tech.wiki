@@ -27,6 +27,7 @@ Design
  Research
 * [Progressive Enhancement](https://github.com/RowinRuizendaal/project-tech/wiki/progressive-enhancement)
 * [Looping | High-order functions](https://github.com/RowinRuizendaal/project-tech/wiki/looping-hof)
+* [A1](https://github.com/RowinRuizendaal/project-tech/wiki/A1)
 
 
 **Backend**
