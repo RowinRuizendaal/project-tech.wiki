@@ -1,4 +1,4 @@
-# Front-end
+<!-- # Front-end -->
 <!-- * [Benchmark research](https://github.com/RowinRuizendaal/project-tech/wiki/benchmark)
 * [Dating ideas | Design patterns](https://github.com/RowinRuizendaal/project-tech/wiki/Dating-Ideas)
 * [Styleguide](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
@@ -19,7 +19,7 @@ Research
 
 Design
 
-* [Benchmark research](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
+* [style-guide](https://github.com/RowinRuizendaal/project-tech/wiki/style-guide)
 * [Static website](https://rowinruizendaal.github.io/project-tech/static-website/index.html)
 
 
