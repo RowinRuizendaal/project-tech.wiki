@@ -1,8 +1,5 @@
 # Benchmark
 
-
-## Benchmark
-
 **List of dating sites**
 1. Tinder: Swipe user cards to the left or right, right = like and left = skip (Free + Premium)
 2. Relatieplanet.nl: uses an overlay of user-profiles (quick overview), free and paid versions

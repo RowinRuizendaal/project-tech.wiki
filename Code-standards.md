@@ -127,9 +127,14 @@ These extensions are all great, but unfortunately i dont use chrome that much so
 
 [MongoDB](https://www.npmjs.com/package/mongodb)
 
-[Body-parser](https://www.npmjs.com/package/body-parser)
+[Cookie-parser](https://www.npmjs.com/package/cookie-parser)
 
-These packages are great, Express is a must have, Request can helps me to make http calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is a awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interessting package for sure.node
+[express-session](https://www.npmjs.com/package/express-session)
+
+
+These packages are great, Express is a must have, Request can helps me to make http calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is a awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interessting package for sure.node.
+
+I will be using cookie-parse and express-session combined so I am able to make sessions within my login form, with the cookie parser I am able to store cookies within my application.
 
 ## Template engines
 
