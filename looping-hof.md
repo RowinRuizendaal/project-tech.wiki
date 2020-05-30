@@ -168,3 +168,7 @@ console.log(reduce);
 
 
 [codepen](https://codepen.io/ruizenr1/pen/PoPvPJO?editors=1111)
+
+## Sources
+
+JavaScript Loops. (z.d.). Geraadpleegd op 20 mei 2020, van https://www.dofactory.com/error/error?aspxerrorpath=/tutorial/javascript-loops
