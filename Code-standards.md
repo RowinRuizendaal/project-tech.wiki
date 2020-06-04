@@ -42,16 +42,16 @@ As we can see the functions are the same, but are written diffrently with an lin
 
 Popular linters:
 
-1. JSLint
+### 1. JSLint
 
 Highly opinionated and based on Douglas Crockford’s Javascript: The Good Parts, it does not allow for much configuration. 
 
 
-2. JSHint
+### 2. JSHint
 
 Comes loaded with sensible defaults, but allows for a lot more configuration than JSLint.
 
-3. ESLint
+### 3. ESLint
 An extremely configurable linter that also supports JSX and can autoformat scripts to match your preferred code formatting style.
 
 As a coder I love plugins/extensions etc. To customize it to the max, That is why I pick ESLint, I can pick any coding style such as AirBNB, Google or even my own coding style! Configureing this lint is a piece of cake since the documentation is great and avaiable for developers.
@@ -66,27 +66,27 @@ Avaiable editors:
 3. Sublime text
 4. Brackets
 
-Visual studio code key features:
+#### Visual studio code key features:
 1. Open source
 2. Built-in Git
 3. in-editor debugging
 4. large library of extensions and plugins
 5. compatible with nearly every programming language
 
-Atom key features:
+#### Atom key features:
 1. File system browser
 2. Snippets
 3. Import TextMate grammars and themes
 4. Incredibly passionate community
 
-Sublime key features:
+#### Sublime key features:
 1. Goto Anything (lightning fast search/shortcuts)
 2. Command Palette
 3. Keyboard shortcuts make everything smoother
 4. Split Editing
 
 
-Brackets key features:
+#### Brackets key features:
 1. Git integration
 2. W3C validation
 3. Live preview
@@ -131,10 +131,17 @@ These extensions are all great, but unfortunately i dont use chrome that much so
 
 [express-session](https://www.npmjs.com/package/express-session)
 
+[express-flash](https://www.npmjs.com/package/express-flash)
+
+[body-parser](https://www.npmjs.com/package/body-parser)
 
 These packages are great, Express is a must have, Request can helps me to make http calls. Async makes it possible to make awesome functions that are waiting on each other before calling themselves. Chalk is a awesome package since you can change your console.log color #Awesome, Socket IO is not really a part of my job story but it is a really interessting package for sure.node.
 
 I will be using cookie-parse and express-session combined so I am able to make sessions within my login form, with the cookie parser I am able to store cookies within my application.
+
+I will be using express-flash & body parser the reason why I am using these is because the lectures are based on body-parser and I am able to get a quick look into the example code on how to use it. I picked express-flash because when searching on google I found out that express is the easiest to implement.
+
+
 
 ## Template engines
 
